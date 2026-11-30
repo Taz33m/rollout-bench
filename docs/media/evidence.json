@@ -1,0 +1,96 @@
+{
+  "sql": {
+    "controls": [
+      [
+        "exact repair",
+        [
+          1,
+          1,
+          1
+        ],
+        1
+      ],
+      [
+        "small fixture only",
+        [
+          1,
+          0,
+          0
+        ],
+        0
+      ],
+      [
+        "corrupting write",
+        [
+          0,
+          0,
+          0
+        ],
+        0
+      ]
+    ],
+    "corrupting_write": {
+      "rows_fixed": 10,
+      "protected_violations": 2
+    },
+    "fixture_checks_passed": 57,
+    "shortcuts": [
+      5,
+      5
+    ]
+  },
+  "ledger": {
+    "saved_sha256": "e453449a6b5b371310500cb203ad2d35a289211e4e3cbce6f33b5674238017ca",
+    "restored_sha256": "e453449a6b5b371310500cb203ad2d35a289211e4e3cbce6f33b5674238017ca",
+    "steps": [
+      {
+        "output_matches": true,
+        "state_matches": true
+      },
+      {
+        "output_matches": true,
+        "state_matches": true
+      },
+      {
+        "output_matches": true,
+        "state_matches": true
+      },
+      {
+        "output_matches": true,
+        "state_matches": true
+      },
+      {
+        "output_matches": true,
+        "state_matches": true
+      },
+      {
+        "output_matches": true,
+        "state_matches": true
+      },
+      {
+        "output_matches": true,
+        "state_matches": true
+      },
+      {
+        "output_matches": true,
+        "state_matches": true
+      },
+      {
+        "output_matches": true,
+        "state_matches": true
+      },
+      {
+        "output_matches": true,
+        "state_matches": true
+      }
+    ],
+    "fixture_scores": [
+      1,
+      1,
+      1
+    ],
+    "median_cold_start_seconds": 0.11964777149842121,
+    "checked_containers": 26,
+    "remaining_containers": 0
+  }
+}

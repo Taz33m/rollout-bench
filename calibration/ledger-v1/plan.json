@@ -1,0 +1,16 @@
+{
+  "model": "qwen/qwen3.5-9b-flex",
+  "reward": "exact_reconciliation",
+  "tasks": {
+    "f739796ba650eb4af1312f6c2d03f02ca1fba1e92962de83b663d7e9c6fded0a": "basic",
+    "c4d5b186a5883d70c86d790a71d2d3d2896f0364a6a262bddbf32af306ad175e": "basic",
+    "2f1b18d5022c5194dbcfda75b040aba40d5ccadcde208dee7c9ec7108dbb6ff2": "basic",
+    "5656d8d458f04e566cc0e60f982b60270683307718d426e651d7126b6539babd": "deliveries",
+    "a63b21c29e7eb74ab58648877628493bef00c992416153378a87f81cef7d2422": "deliveries",
+    "5b88c1908f9848c84d52ab9ce3ae9fd80e8e3782babccf890ed7cbbb16018c0b": "deliveries",
+    "2e0531118f1535354910f2da05c1615fce952fc33bc45a9f518755e2a053141a": "revisions",
+    "a255ea717957773939b09f1e0a33b991784629cf9e67d161741d289c6018c9e9": "revisions",
+    "985f341e371f8d1ed8649b6ba073b4ba8e81ddfcf9c3b59296c46ac1b2bdf694": "revisions"
+  },
+  "verifier_sha256": "901662478b3ff936c722e9c0bfe25da010555c171641bd7512a4efb2b375638b"
+}

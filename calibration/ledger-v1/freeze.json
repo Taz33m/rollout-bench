@@ -1,0 +1,54 @@
+{
+  "name": "Ledger Workspace calibration v1",
+  "frozen_on": "2026-11-30",
+  "prime_model": "qwen/qwen3.5-9b-flex",
+  "serving": "Prime hosted shared inference; local Docker evaluator",
+  "pricing_source": "https://api.pinference.ai/api/v1/models",
+  "prime_prices_usd_per_million": {
+    "input": "0.0425",
+    "cache_read": "0.03825",
+    "output": "0.0625"
+  },
+  "design": {
+    "tiers": [
+      "basic",
+      "deliveries",
+      "revisions"
+    ],
+    "seeds": [
+      17,
+      41,
+      73
+    ],
+    "tasks_per_tier": 3,
+    "rollouts_per_task": 4,
+    "planned_rollouts": 36,
+    "fixtures_per_submitted_program": 3,
+    "correctness": "all three replays must pass",
+    "aggregation": "equal weight per task; pass@1 is the overall solve rate",
+    "pass_at_k": [
+      1,
+      2,
+      4
+    ],
+    "gate": "all 36 scored, distinct tier solve rates (at least two), 0.2 <= mean <= 0.6",
+    "unscored": "report exclusions and leave gate undetermined for an incomplete run"
+  },
+  "versions": {
+    "ledger-workspace": "0.2.0",
+    "verifiers": "0.4.1",
+    "rl-portfolio-harness": "0.1.0"
+  },
+  "sha256": {
+    "calibration/ledger-v1/plan.json": "38d31725f2a7d21954f9eea207873fbd250ffc4564501347f8a6460412806de2",
+    "calibration/ledger-v1/run.toml": "c094976aec7806be9b64c0259f8a98f08db014402900b620914a9aaa671dd64d",
+    "environments/ledger-workspace/ledger_workspace/__init__.py": "358bbe17056c8b83251a7731d406cc50ff8ab1005a628e9d24f66769c0139699",
+    "environments/ledger-workspace/ledger_workspace/calibration-v1.json": "2ffccb26f17cb36990c2279c9fba4e81bd312202b5394a8f027838476360968f",
+    "environments/ledger-workspace/ledger_workspace/distribution.py": "fc28b6e82f47146acf90611b712a3e8d5f4fd0b8175b80ca9c022a81f9727bae",
+    "environments/ledger-workspace/ledger_workspace/task.py": "f3dddf3a394a4acb7287c146a0cf5b344ec5c7d2edd984618b7b7023bf1e57a2",
+    "environments/ledger-workspace/ledger_workspace/tools.py": "17a43961eb35d91fab9212e3cbe6c92b24735ecbdc9369e2bfab0eebbaf12f89",
+    "environments/ledger-workspace/pyproject.toml": "ba62e3a8aeea5b525ab7bb04e06877f79f1f45040cbf489a872c5585b7c9d0d3",
+    "review/calibration.py": "4bdc8de805962c288cb05878e2c430c018c5212dec34e8b441ee6559ae804b39",
+    "review/ledger_calibration.py": "ff9596fe4ff355c51ab984fe50b88baa9c9fabd3d73eab568d969e51f3d730d4"
+  }
+}

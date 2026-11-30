@@ -1,0 +1,29 @@
+account,cents
+Réserve,9822
+cash,-21
+split/005,3657
+split/010,8286
+"Fees, local",8159
+"Fees, local",-49
+Réserve,-9808
+split/003,3518
+split/002,91
+split/003,-73
+split/000,6385
+split/003,3518
+split/010,-8263
+split/005,-3574
+split/011,-8490
+"Fees, local",8159
+split/006,-2948
+split/000,-6362
+split/007,77
+"carry
+forward",-4140
+cash,8480
+cash,8480
+split/008,3773
+ cash,32
+split/008,-92
+split/008,3773
+split/001,-1098

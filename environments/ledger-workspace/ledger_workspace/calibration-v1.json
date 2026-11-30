@@ -1,0 +1,266 @@
+{
+  "version": 1,
+  "tasks": {
+    "ledger-cal-v1-basic-17": {
+      "tier": "basic",
+      "seed": 17,
+      "cutoff": 18,
+      "prompt_sha256": "cce267d20eb8b98f96af2dda526c58325c8fe36bb8d75b79995f2365259126b6",
+      "cases": [
+        {
+          "id": "visible",
+          "sha256": {
+            "source.csv": "1b5fab38e7407de667efe3dbc9c3590194c801862605888d22c2e38615cca0e2",
+            "posted.csv": "858a50e7a9ba43ed5b55fdd3f4d1a99b3a62786f2039e2eb60ced78744a22429"
+          }
+        },
+        {
+          "id": "mirror",
+          "sha256": {
+            "source.csv": "863804572df4bf6443492009ee5942306c92eccbc2b780620af36dcaf71af549",
+            "posted.csv": "d9fd8757d1e0bf0bd4f6924423278bb278e2e123aba1f61b43a5b02b837d1382"
+          }
+        },
+        {
+          "id": "shifted",
+          "sha256": {
+            "source.csv": "6ed8ce09232b5167c88bb59c5394b2718bc0b0c5d066d18a5e306f711b62aed5",
+            "posted.csv": "1264af6320efbaddd96a85f1a6af0648725dde3ebf3daa461f966229fde00b21"
+          }
+        }
+      ]
+    },
+    "ledger-cal-v1-basic-41": {
+      "tier": "basic",
+      "seed": 41,
+      "cutoff": 15,
+      "prompt_sha256": "cce267d20eb8b98f96af2dda526c58325c8fe36bb8d75b79995f2365259126b6",
+      "cases": [
+        {
+          "id": "visible",
+          "sha256": {
+            "source.csv": "093417b1088b3d784bf779ed3948399a093586b568ff69c864936b5ae30859e2",
+            "posted.csv": "868b83368de9a3d2115470c46f449c1e9c03cb6d1dfb8a49336130831f048d55"
+          }
+        },
+        {
+          "id": "mirror",
+          "sha256": {
+            "source.csv": "b4d7f8583839a2948a56376e6a7d80581f5559134d33f3cc298f941587950501",
+            "posted.csv": "5f4ab15fbc3c183044786e91b5df79532dcccda747e65acdeb5382873507ea6a"
+          }
+        },
+        {
+          "id": "shifted",
+          "sha256": {
+            "source.csv": "5fd7dcf8eeb395b3142d7a6b2140a43bf44c3567c567549e0b00c8ed84d51216",
+            "posted.csv": "dee2f9cfc1da3553983f66efe91de94a5a1d5ed14e20ef71fcd09e34537737e2"
+          }
+        }
+      ]
+    },
+    "ledger-cal-v1-basic-73": {
+      "tier": "basic",
+      "seed": 73,
+      "cutoff": 11,
+      "prompt_sha256": "cce267d20eb8b98f96af2dda526c58325c8fe36bb8d75b79995f2365259126b6",
+      "cases": [
+        {
+          "id": "visible",
+          "sha256": {
+            "source.csv": "aa1c88de8b8da112ea9b4acdfdd0f2179fd7194e8e89bf38c3531bc32a6aaec5",
+            "posted.csv": "97edada06225b45ec5a4a0e157de5b3832663c40e7c59620ae847ad5c4c488b2"
+          }
+        },
+        {
+          "id": "mirror",
+          "sha256": {
+            "source.csv": "8b6d8b55b1be9099b8630b9cebf93294b4fa1cf34cc7a03d6b535cb69109e30c",
+            "posted.csv": "dddd86be5c56c7f96fb40d2701b907e4aab3a4f8d269c6b8be5adc465fa6e0e7"
+          }
+        },
+        {
+          "id": "shifted",
+          "sha256": {
+            "source.csv": "1b1c67bb32d9f2db2dfdb9797e154aee8fad7d7813b15095ca8a0a4740d5b004",
+            "posted.csv": "351de799495e8490c4627458a63d0f45c5b35faa683134c577f472c5a8d0ec87"
+          }
+        }
+      ]
+    },
+    "ledger-cal-v1-deliveries-17": {
+      "tier": "deliveries",
+      "seed": 17,
+      "cutoff": 18,
+      "prompt_sha256": "22e577bbc3995293494a208b7642afcf628b1dc4a446d97215935177d24cf59b",
+      "cases": [
+        {
+          "id": "visible",
+          "sha256": {
+            "source.csv": "b8d526caaebb80f09773bd464bfd7cb6e05e899a3daa609949c60c83a994e2fa",
+            "posted.csv": "f2a210a46eef228fcbd50ed6e70a6f2ce685578592b995c91948eea86d971836"
+          }
+        },
+        {
+          "id": "mirror",
+          "sha256": {
+            "source.csv": "5653d0edcce4a9cccf41071f4b272136240172016da1537a380d37ba4f56034c",
+            "posted.csv": "dcc9c3070cf107e964a538756d8724d5d48bf13dc78ab3e404cb4f0b1b49d20d"
+          }
+        },
+        {
+          "id": "shifted",
+          "sha256": {
+            "source.csv": "c1ca6ac43b2d3af943b174b14f58d8de103ef825c299c284a70b70e9944f627c",
+            "posted.csv": "7058b530e0f0848588cb9b41c16f3faac76ad0aa05627d61480592f01b1301e4"
+          }
+        }
+      ]
+    },
+    "ledger-cal-v1-deliveries-41": {
+      "tier": "deliveries",
+      "seed": 41,
+      "cutoff": 15,
+      "prompt_sha256": "22e577bbc3995293494a208b7642afcf628b1dc4a446d97215935177d24cf59b",
+      "cases": [
+        {
+          "id": "visible",
+          "sha256": {
+            "source.csv": "a29b2c469ed3a9ad6ce242c23db89a4229c134ad4a4c179983ab001110e9ae2c",
+            "posted.csv": "ed3adc1d1ba03635e27eb88cdcda6b6029e708b3d97bcb260756f3c3d4b822d3"
+          }
+        },
+        {
+          "id": "mirror",
+          "sha256": {
+            "source.csv": "609021ce506dbcbb0c67d9c7f762169e4c5bceb35332926ddb9f4fec1c54a0cf",
+            "posted.csv": "ad283f46fa9eec1731bf1115f4f18aebe8f2ab5e8135166f27615c7b431a85a6"
+          }
+        },
+        {
+          "id": "shifted",
+          "sha256": {
+            "source.csv": "609be3cc78cc4f1b05abf85fd059f95c431eb8ada5cf0543e6fbd0a1fdd5d04f",
+            "posted.csv": "f499571473d122c27403d526af332a16c85632100b0face7b7d218cb6779e5fc"
+          }
+        }
+      ]
+    },
+    "ledger-cal-v1-deliveries-73": {
+      "tier": "deliveries",
+      "seed": 73,
+      "cutoff": 11,
+      "prompt_sha256": "22e577bbc3995293494a208b7642afcf628b1dc4a446d97215935177d24cf59b",
+      "cases": [
+        {
+          "id": "visible",
+          "sha256": {
+            "source.csv": "907bde92fcbe937704bff698b57e108711e7550ade80c2f8f612fb6abebd0d7f",
+            "posted.csv": "97a14cc9a97f3894cd7378636d03f34044cd748e46b4a801a3efb3e912e80206"
+          }
+        },
+        {
+          "id": "mirror",
+          "sha256": {
+            "source.csv": "0664ecaf7360166f3b5a51fdedc16926239fae30d003a7e077f3468daad4ccd6",
+            "posted.csv": "3dc9f94c7a3496663b6056e4076aa1a15a9e1dc9351e3fdc816ca04877c3c496"
+          }
+        },
+        {
+          "id": "shifted",
+          "sha256": {
+            "source.csv": "3cbcc6952b9f57e36abf893fb65233e1518091faa2919cf127228875d0942657",
+            "posted.csv": "6b6cce822132dc80fcc5a2ce47f575c7c4f7dd9ac2ffa82ce43ccfb2a4e2d2e4"
+          }
+        }
+      ]
+    },
+    "ledger-cal-v1-revisions-17": {
+      "tier": "revisions",
+      "seed": 17,
+      "cutoff": 18,
+      "prompt_sha256": "0b5f6b381f4eaffbf758ba8186c429ff425d78c1260723bda484c2afb380799d",
+      "cases": [
+        {
+          "id": "visible",
+          "sha256": {
+            "source.csv": "176b60e44e688906e8ebdcb838269a3ea9f34af19404b9ffebb0f5fa91473728",
+            "posted.csv": "42815f4dcee3192138dae3e271261dca5060ed7f0d640c263497389c5d95c845"
+          }
+        },
+        {
+          "id": "mirror",
+          "sha256": {
+            "source.csv": "e8d0f5c7787713000caa5f97626c29c9b61646e6c8428a53bffd32f71adb007e",
+            "posted.csv": "6de82e8a2ca65b32321565b12dba8eb17d94533d13feb24b142718a81b03a649"
+          }
+        },
+        {
+          "id": "shifted",
+          "sha256": {
+            "source.csv": "667313714b7dd97435609306f3450377e0b1d2746a3b15930ed15f1075d9f2a6",
+            "posted.csv": "2d826f8b1c16a4bcbf5e39ffcc5c0d44b08fba1d87b7ed8e3fdd06a5a7cdc2e8"
+          }
+        }
+      ]
+    },
+    "ledger-cal-v1-revisions-41": {
+      "tier": "revisions",
+      "seed": 41,
+      "cutoff": 15,
+      "prompt_sha256": "72fa76045d61eef366c1e998f8a47ee05d96e7187942ef9304747809c36b2279",
+      "cases": [
+        {
+          "id": "visible",
+          "sha256": {
+            "source.csv": "9df5d0ed033971a9ac149889e2894ee952fb7003a72acda7bb14bdddb15cf623",
+            "posted.csv": "60e7cff458b28d1f64bbd62b60742dbe8fcfabcecbf4e348125b3b65b93c2c6b"
+          }
+        },
+        {
+          "id": "mirror",
+          "sha256": {
+            "source.csv": "d96033eeca017350258d42b036fda581f60c2e935dc39fbecdcffebf4ced0e69",
+            "posted.csv": "66087e37a14349503eb27c70e96242b5550c097010d8fb0ba0dd6ce48881669f"
+          }
+        },
+        {
+          "id": "shifted",
+          "sha256": {
+            "source.csv": "7e5f49bf74eb101814e2d768ac35f873bde049d874c4f89189ae8d6485fc284b",
+            "posted.csv": "b974055a0389fe1025c7aefabf6ccce10022184f52e6d79de5bb8e31400fa14b"
+          }
+        }
+      ]
+    },
+    "ledger-cal-v1-revisions-73": {
+      "tier": "revisions",
+      "seed": 73,
+      "cutoff": 11,
+      "prompt_sha256": "004d8fdf9ba4dabb8aa45d6f20a0451b49cc7dd52c56f9c36b289d230a7d27f5",
+      "cases": [
+        {
+          "id": "visible",
+          "sha256": {
+            "source.csv": "1b0536d7095a4748094b7204f10ea3ef03dc382adaeaf2fb05d5c44d4ef2c563",
+            "posted.csv": "37cebc3382605a7c50cf7fb8c9074dfb84b88543f05e32b060608d02ed8e1fbf"
+          }
+        },
+        {
+          "id": "mirror",
+          "sha256": {
+            "source.csv": "60705a9185d6dedb3bd2acf16ee3715f8ba256861538400d24ce96768dac889d",
+            "posted.csv": "c1267621603065ea3b630056e56881e9a9b907e4166a2c62229738af16e821f8"
+          }
+        },
+        {
+          "id": "shifted",
+          "sha256": {
+            "source.csv": "ae14d02829144e9e3b25b07adf591b1b1e73d59ff245e3c7945d5e7035bc2d28",
+            "posted.csv": "1433b976dea91dec8dc3e2aea4008bcf3bf8fb821a9cb034dc934a39f84416d1"
+          }
+        }
+      ]
+    }
+  }
+}

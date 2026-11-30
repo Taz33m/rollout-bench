@@ -1,0 +1,20 @@
+[project]
+name = "order-total-repair"
+version = "0.1.1"
+description = "Manifest-driven SQLite order repair for Prime Intellect"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "verifiers==0.4.1",
+    "rl-portfolio-harness @ git+https://github.com/Taz33m/rl-portfolio-harness.git@5bc709bc51d6c6a30c909e80a627fca10e3b9b0d",
+]
+
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["order_total_repair"]
+
+[tool.setuptools.package-data]
+order_total_repair = ["TASK.md", "CONTRACT.md", "manifest.json", "manifest.sha256", "fixture-profile.json", "fixtures/*.sqlite"]

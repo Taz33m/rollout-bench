@@ -1,0 +1,11 @@
+.venv/
+.pytest_cache/
+__pycache__/
+traces/
+*.egg-info/
+build/
+dist/
+
+# local planning notes and run artifacts
+/GOAL.md
+/outputs/

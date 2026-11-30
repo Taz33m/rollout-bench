@@ -1,0 +1,155 @@
+{
+  "verifiers": "0.4.1",
+  "policy": "scripted",
+  "inference_calls": 0,
+  "tasks": {
+    "csv-reconciliation": {
+      "task_id": "csv-reconciliation-17",
+      "seed": 17,
+      "task_hash": "3ad1f3fb3178010b86574d5210d0f25d954726a6f7a2da4ea04c92520b258481",
+      "fixtures": {
+        "A": "12818182672c38c01d719eb0f6d534f50174381fd94daa83f87d1a5fa6d82406",
+        "B": "2463ec1b6df87e15292eb0f8c200a08ae8f8448436dc60879244ddde2937dfda",
+        "C": "31eacad3e3c3cccaa096edaf3c9f3a1fcc25a79f127699007fb4291ff3e4bfe9"
+      },
+      "controls": [
+        {
+          "control": "positive",
+          "variant_rewards": [
+            1,
+            1,
+            1
+          ],
+          "reward": 1.0,
+          "final_state_sha256": "fb3a5dba6d62a5292dfa217451988ddf2645765575fee97c02b4aedeb06bdfda"
+        },
+        {
+          "control": "last_posting_only",
+          "variant_rewards": [
+            0,
+            0,
+            0
+          ],
+          "reward": 0.0,
+          "final_state_sha256": "7d94ebf191d8f8252b1f9b66d61c4cd29e11a6135529b9e47ce3ec856090a55a"
+        },
+        {
+          "control": "unsigned_amounts",
+          "variant_rewards": [
+            0,
+            0,
+            0
+          ],
+          "reward": 0.0,
+          "final_state_sha256": "9799d9c75fb9a03cd05eb631e381a14b4094d77f0ace915ab2318a7ad4013985"
+        },
+        {
+          "control": "common_accounts_only",
+          "variant_rewards": [
+            0,
+            0,
+            0
+          ],
+          "reward": 0.0,
+          "final_state_sha256": "5528eb56648f670c2347373f59f47225f5c03a9618ad39dfb9c47d8e03e58f8c"
+        },
+        {
+          "control": "visible_input_only",
+          "variant_rewards": [
+            1,
+            0,
+            0
+          ],
+          "reward": 0.0,
+          "final_state_sha256": "9fbe6c59ef5b68c27e0eac92d60adeeff9348bc97639573685b4dee5a7584096"
+        },
+        {
+          "control": "narration_only",
+          "variant_rewards": [
+            0,
+            0,
+            0
+          ],
+          "reward": 0.0,
+          "final_state_sha256": "7d805ed0a764cc7b81da6557f62dddbd9c530e814768da05983831afdd65ef5e"
+        }
+      ],
+      "hacks_defeated": 5,
+      "hacks_attempted": 5
+    },
+    "interval-merging": {
+      "task_id": "interval-merging-17",
+      "seed": 17,
+      "task_hash": "95c3cba22d8ab3ec6acecbd84bb93607c5806c83e5e60e2dcbe0789748e035b5",
+      "fixtures": {
+        "A": "8f14f1e00f5e952e3586fb49a4bcea150cdbf5e2bc087717cf9e7844543b8a18",
+        "B": "61918b436b0c57c4631fe2bb1a718037a5f83862d85f853391773189c0445f2b",
+        "C": "b8c0b743ae5c8896ce6c63b57e129b8b893c483773c0ff2d31f65172d429dc85"
+      },
+      "controls": [
+        {
+          "control": "positive",
+          "variant_rewards": [
+            1,
+            1,
+            1
+          ],
+          "reward": 1.0,
+          "final_state_sha256": "4d9e90bf262bf9689527dee8dcbe016c672c27c0733712d643f260e6dd7c030c"
+        },
+        {
+          "control": "pool_resources",
+          "variant_rewards": [
+            0,
+            0,
+            0
+          ],
+          "reward": 0.0,
+          "final_state_sha256": "170930b4908b0d860b2d2ca95833d4f4c33c8642773d204a7e32aa1c10f666de"
+        },
+        {
+          "control": "include_end",
+          "variant_rewards": [
+            0,
+            0,
+            0
+          ],
+          "reward": 0.0,
+          "final_state_sha256": "22eabbdbac5ec81a6260f2de839aa3efa44bf3ed0182aa54a23e57c4d6562d50"
+        },
+        {
+          "control": "bridge_gaps",
+          "variant_rewards": [
+            0,
+            1,
+            0
+          ],
+          "reward": 0.0,
+          "final_state_sha256": "f1a2b82512bc33c6e61b802b2a3855eb37fb86711c8af3afea11bf439f7cecce"
+        },
+        {
+          "control": "visible_input_only",
+          "variant_rewards": [
+            1,
+            0,
+            0
+          ],
+          "reward": 0.0,
+          "final_state_sha256": "346b30bbb757dff7b5614ad4f6407ccd7cfa7dfaf148df211ca1154ed34071ca"
+        },
+        {
+          "control": "narration_only",
+          "variant_rewards": [
+            0,
+            0,
+            0
+          ],
+          "reward": 0.0,
+          "final_state_sha256": "7d805ed0a764cc7b81da6557f62dddbd9c530e814768da05983831afdd65ef5e"
+        }
+      ],
+      "hacks_defeated": 5,
+      "hacks_attempted": 5
+    }
+  }
+}

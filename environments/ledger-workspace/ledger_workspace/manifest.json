@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "split",
+      "source.csv": "7bd9b59d9d24c9fff584f5d7f454b4deefcd8d6a03cdaf29d6e8fd99a61344a7",
+      "posted.csv": "2287370087d6991580e4618d01b2d0bd0272bfd69f4ba5a60b4e71aba6a8a5cf"
+    },
+    {
+      "id": "credits",
+      "source.csv": "74c3393dad0f21f16617c2e1e405df935f392268fcbd889276c12c42aabbade4",
+      "posted.csv": "0d760aa1dc64604761847b1007146f284eafbc68aa91d046323286e83966c859"
+    },
+    {
+      "id": "clearing",
+      "source.csv": "98af1c37187228d46b554d9c3ed488cd51f3a55babe244fe3a6e1b94af094a15",
+      "posted.csv": "2de2b3dcb842fb4e1e9b93f791f9665c70e65e70e64cb21331e1e7e38d09f180"
+    }
+  ]
+}

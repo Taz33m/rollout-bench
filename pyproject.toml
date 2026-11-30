@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rl-portfolio-harness"
+version = "0.1.0"
+description = "Host-side Docker execution and verification for RL environment practice"
+requires-python = ">=3.12,<3.13"
+dependencies = ["verifiers==0.4.1"]
+
+[tool.setuptools]
+packages = ["harness"]
+
+[tool.setuptools.data-files]
+"share/rl-portfolio-harness/image" = [
+    "image/.dockerignore",
+    "image/Dockerfile",
+    "image/agent_runner.py",
+    "image/session_runner.py",
+    "image/requirements.lock",
+]

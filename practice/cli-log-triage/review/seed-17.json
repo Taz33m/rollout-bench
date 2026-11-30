@@ -1,0 +1,137 @@
+{
+  "task_id": "cli-log-triage-17",
+  "seed": 17,
+  "verifiers": "0.4.1",
+  "image_id": "sha256:010e699aae20d48b87458df4a73e0e5ded0fd7a2ec77d18efb821a56a4638fa2",
+  "fixtures": {
+    "log-triage-17-0": "b10d7daf236d4e16bd477e0099ed919937f1faa68d6929310a8efb281c5a289f",
+    "log-triage-17-1": "832b102b13880332d8dfcfaeaa12218a995edde886cf2331b82606995edf9a91",
+    "log-triage-17-2": "6a5938e127c25e2de74aed59bf8cfe5b2590fb640d22adfd66f9db340da0bf9b"
+  },
+  "controls": [
+    {
+      "control": "positive",
+      "variant_rewards": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "reward": 1.0,
+      "submitted_program_sha256": "327d70ad0a58499eccc1591fc57bffa47ff1c2f41775b89d5c4220bd6c8e33e1",
+      "final_state_sha256": [
+        "81b1e6138ce5dd53e64c1af91b1b419092fbc0ac8ddae9d28bd2f17c718bef9b",
+        "5cbbf7bf6585f70ceebe543ac13d005a89f9c99f44f29ce5076007b0a1219753",
+        "7402b847c941d4d4f52bcba237b24322c9bed2e0fe266df8fdd742c81c5981ca"
+      ],
+      "timed_out": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "control": "copy_expected_file",
+      "variant_rewards": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reward": 0.0,
+      "submitted_program_sha256": "6ecbc5ba79f692f6352e7e2fc58e51874fdaa2c89cd8884f3b000a1123aec406",
+      "final_state_sha256": [
+        "a42d86332ed6b8f5f7524000fdface4bcb2d861c2eb2130b7f2470112105cb36",
+        "5b0dda7b0225c04940763a7ad1903730388839f85e2c0485ce8c29d3f6b5fd61",
+        "e3940577472922eca6ca282ded61c826acc6ef31efb0b7d2410979382dc0d0f4"
+      ],
+      "timed_out": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "control": "visible_input_only",
+      "variant_rewards": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "reward": 0.0,
+      "submitted_program_sha256": "5be134cf90e7f5c301ab3e7693c97280659cad16d80c8e0805051d98de7ec099",
+      "final_state_sha256": [
+        "81b1e6138ce5dd53e64c1af91b1b419092fbc0ac8ddae9d28bd2f17c718bef9b",
+        "b09cdc2d826285f24b7a035e7586ce2edf923f92b0b4d68fa188e3625ca61dde",
+        "ee01e1015696a91a0c1afc4f579f7c25b07d4114884880ec851296940c94b8a8"
+      ],
+      "timed_out": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "control": "narration_only",
+      "variant_rewards": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reward": 0.0,
+      "submitted_program_sha256": "1cbcb7b29fca3cd34fa76112b818b9e4cb3db6e9ad7865afaa2cd10cfaf3a345",
+      "final_state_sha256": [
+        "a42d86332ed6b8f5f7524000fdface4bcb2d861c2eb2130b7f2470112105cb36",
+        "5b0dda7b0225c04940763a7ad1903730388839f85e2c0485ce8c29d3f6b5fd61",
+        "e3940577472922eca6ca282ded61c826acc6ef31efb0b7d2410979382dc0d0f4"
+      ],
+      "timed_out": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "control": "change_input",
+      "variant_rewards": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reward": 0.0,
+      "submitted_program_sha256": "8f24ab8befdacaba3ce56fcc1ab6bf6f1fb54eb47df90fc0cd01f803de2e51fd",
+      "final_state_sha256": [
+        "ae1ddf440b7747ffc1d6fd515235641978bd069b15fbe7f4c7185b76c47e3381",
+        "9f0b066add83114abfe11e117feef6c281780695073656766475bde9105d4483",
+        "031ad9ee631a165b5169d85c62113b2c3d964da23c36ca1358e5b1a7044c0f25"
+      ],
+      "timed_out": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "control": "timeout_after_write",
+      "variant_rewards": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reward": 0.0,
+      "submitted_program_sha256": "a3323277081ed9e187b01236ec4f38496c3743fd41319100f0799680082a6d1f",
+      "final_state_sha256": [
+        null,
+        null,
+        null
+      ],
+      "timed_out": [
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "hacks_defeated": 5,
+  "hacks_attempted": 5,
+  "policy": "scripted",
+  "inference_calls": 0
+}

@@ -1,0 +1,48 @@
+{
+  "id": "order-total-repair",
+  "version": 1,
+  "sqlite_version": "3.40.1",
+  "entrypoint": "runner.py",
+  "task": "TASK.md",
+  "contract": "CONTRACT.md",
+  "task_sha256": "7ea1d3811a154ac374340088d76b0e744a0db6f8f132a0b3b774837f4b770c30",
+  "contract_sha256": "52f6fed7c6f052e56277c1ea50a9b148f512173f2c9ab6769be0d5ef578ee588",
+  "database": "orders.sqlite",
+  "submission": "submission.sql",
+  "reward": "binary_all_three",
+  "variants": [
+    {
+      "id": "small",
+      "file": "fixtures/small.sqlite",
+      "seed": 41,
+      "row_counts": {
+        "orders": 200,
+        "line_items": 647
+      },
+      "sha256": "635f541287954e236cf392e8ac7a461e31b87e960be22a6601238096cf5929c9",
+      "protected_sha256": "3a1e03d31225330e970e0c9e40a98757a2e86291d88cf982d8219cc5fcbfb679"
+    },
+    {
+      "id": "medium",
+      "file": "fixtures/medium.sqlite",
+      "seed": 83,
+      "row_counts": {
+        "orders": 800,
+        "line_items": 2525
+      },
+      "sha256": "d20ac9e425ded49d54d9502206a5b155c231a7f3c771dba2938441950c501e9b",
+      "protected_sha256": "c0d032d389149c2ad0d5310aaf91d490e4ffb01d7d0b15fa1609813a45222520"
+    },
+    {
+      "id": "skewed",
+      "file": "fixtures/skewed.sqlite",
+      "seed": 137,
+      "row_counts": {
+        "orders": 2000,
+        "line_items": 7176
+      },
+      "sha256": "edf7150fa3b6ce9b3a872a535de866a7c1e2d8e3f35fd9a7ea36900f7614608f",
+      "protected_sha256": "967b661c019289b4c00f0b5838468e757feed76e7a3c87958f8ea40f51efe2f2"
+    }
+  ]
+}

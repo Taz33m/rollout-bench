@@ -1,0 +1,1 @@
+ledger_workspace/fixtures/*.csv -text whitespace=cr-at-eol
