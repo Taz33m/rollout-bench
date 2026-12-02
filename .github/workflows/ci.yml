@@ -16,6 +16,7 @@ jobs:
         run: |
           uv run --script review/build_prime_wheel.py environments/order-total-repair --out-dir "$RUNNER_TEMP/prime-wheels"
           uv run --script review/build_prime_wheel.py environments/ledger-workspace --out-dir "$RUNNER_TEMP/prime-wheels"
+          uv run --script review/build_prime_wheel.py environments/interval-availability --out-dir "$RUNNER_TEMP/prime-wheels"
           python -m pip install --no-deps "$RUNNER_TEMP"/prime-wheels/*.whl
           python -m pip check
       - name: Build sandbox from the installed host harness
@@ -30,6 +31,7 @@ jobs:
           python -m order_total_repair.review --help
           vf-validate order-total-repair --only-setup --runtime.type subprocess
           vf-validate ledger-workspace --only-setup --runtime.type subprocess
+          vf-validate interval-availability --only-setup --runtime.type subprocess
       - run: python -m pytest -p no:randomly -q -m "not determinism"
       - name: Repeat determinism suite in three fresh pytest processes
         shell: bash

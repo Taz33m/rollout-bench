@@ -1,0 +1,25 @@
+{
+  "id": "interval-availability",
+  "version": 1,
+  "prompt_sha256": "25a8628d8e995d6284727c4aee1b6ad4747bf5efa0e141a14127412273b364d7",
+  "variants": [
+    {
+      "id": "baseline",
+      "sha256": "d12662ddb01b614d94bf290d80c297a89538a3f738c890ca94ed650124bce086",
+      "reservations": 15,
+      "blackouts": 12
+    },
+    {
+      "id": "wide",
+      "sha256": "3861fd41802a34f4679d0d76a47057b088018eed18f74e56eb1b66484ba46ddd",
+      "reservations": 19,
+      "blackouts": 14
+    },
+    {
+      "id": "dense",
+      "sha256": "2459a434fbfa02bfad99995e4ca130b7bd52e8f76fedfd4d31b7bec0c672a219",
+      "reservations": 1311,
+      "blackouts": 876
+    }
+  ]
+}

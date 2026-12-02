@@ -1,0 +1,21 @@
+[project]
+name = "interval-availability"
+version = "0.1.0"
+description = "Exact interval merging and blackout subtraction in an offline sandbox"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "verifiers==0.4.1",
+    "rl-portfolio-harness @ git+https://github.com/Taz33m/rl-portfolio-harness.git@5bc709bc51d6c6a30c909e80a627fca10e3b9b0d",
+]
+
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["interval_availability"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+interval_availability = ["TASK.md", "manifest.json", "fixtures/*.json"]
